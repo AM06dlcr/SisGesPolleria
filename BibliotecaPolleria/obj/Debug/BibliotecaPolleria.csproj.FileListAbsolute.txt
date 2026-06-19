@@ -1,0 +1,6 @@
+C:\Users\m4teo\Desktop\FP-ProyV1\BibliotecaPolleria\bin\Debug\BibliotecaPolleria.dll
+C:\Users\m4teo\Desktop\FP-ProyV1\BibliotecaPolleria\bin\Debug\BibliotecaPolleria.pdb
+C:\Users\m4teo\Desktop\FP-ProyV1\BibliotecaPolleria\obj\Debug\BibliotecaPolleria.csproj.AssemblyReference.cache
+C:\Users\m4teo\Desktop\FP-ProyV1\BibliotecaPolleria\obj\Debug\BibliotecaPolleria.csproj.CoreCompileInputs.cache
+C:\Users\m4teo\Desktop\FP-ProyV1\BibliotecaPolleria\obj\Debug\BibliotecaPolleria.dll
+C:\Users\m4teo\Desktop\FP-ProyV1\BibliotecaPolleria\obj\Debug\BibliotecaPolleria.pdb

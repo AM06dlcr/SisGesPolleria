@@ -1,0 +1,5 @@
+1|1|Combo Entero Familiar|2|Todas las cremas|85|EN PREPARACIÓN
+4|3|1/2 Pollo|2|ninguna|35|EN PREPARACIÓN
+2|5|Combo 1/2 Familiar|1|solo mayonesa|45|EN PREPARACIÓN
+3|6|1/4 Pollo|1|ninguna|18|LISTO
+5|11|1/2 Pollo|1|Ketchup|35|EN PREPARACIÓN

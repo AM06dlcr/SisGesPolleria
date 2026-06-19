@@ -1,0 +1,11 @@
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\obj\Debug\SistemaPolleria.csproj.AssemblyReference.cache
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\obj\Debug\SistemaPolleria.csproj.CoreCompileInputs.cache
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\bin\Debug\SistemaPolleria.exe.config
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\bin\Debug\SistemaPolleria.exe
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\bin\Debug\SistemaPolleria.pdb
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\bin\Debug\BibliotecaPolleria.dll
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\bin\Debug\BibliotecaPolleria.pdb
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\obj\Debug\SistemaP.D83A45F9.Up2Date
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\obj\Debug\SistemaPolleria.exe
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\obj\Debug\SistemaPolleria.pdb
+C:\Users\m4teo\Desktop\FP-ProyV1\SistemaPolleria\obj\Debug\SistemaPolleria.exe.config
